@@ -1,0 +1,6 @@
+review,cleaned,prediction,confidence
+"A wonderful, moving film with brilliant acting.",wonderful moving film brilliant acting,positive,0.829
+This was a boring and predictable movie. I wanted to leave.,boring predictable movie wanted leave,negative,0.966
+The plot was clever and the characters felt real.,plot clever characters felt real,negative,0.615
+"A complete waste of time, the script is terrible.",complete waste time script terrible,negative,0.979
+"It is not the best film of the year, but it is fun to watch.",best film year fun watch,positive,0.779
